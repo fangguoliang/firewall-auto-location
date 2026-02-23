@@ -1,0 +1,34 @@
+Please optimize the firewall auto-locator code with the following tasks:
+
+1. Review all Python code files:
+   - core_models.py
+   - firewall_device.py
+   - topology_builder.py
+   - policy_resolver.py
+   - tests/test_all.py
+
+2. Improve code quality:
+   - Add type hints where missing
+   - Improve naming conventions
+   - Add docstrings for all functions and classes
+   - Enhance error messages
+   - Optimize performance where possible
+
+3. Improve error handling:
+   - Add proper exception handling
+   - Validate inputs
+   - Add helpful error messages
+
+4. Improve logging:
+   - Add logging statements
+   - Use appropriate log levels
+
+5. Ensure all tests still pass after changes
+
+6. Document your changes in code comments
+
+7. Run tests: python tests/test_all.py
+
+8. Commit your changes with message: "Optimization by Claude Code - {summary of changes}"
+
+Please work through these tasks systematically and let me know when complete.

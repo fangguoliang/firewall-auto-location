@@ -383,8 +383,8 @@ if __name__ == "__main__":
     print("=" * 70 + "\n")
 
     if result.wasSuccessful():
-        print("✅ 所有测试通过！代码质量良好。")
+        print("OK - All tests passed! Code quality is good.")
         sys.exit(0)
     else:
-        print("❌ 存在失败的测试，请检查代码。")
+        print("ERROR - Some tests failed. Please review the code.")
         sys.exit(1)
